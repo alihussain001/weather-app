@@ -3,6 +3,9 @@ import logo from "./assets/logo.svg"
 import setting from "./assets/settings.svg"
 import {Settings} from 'react-feather'
 import { ChevronDown } from "react-feather";
+import { Feather as Icon } from "react-feather";
+import Searchbar from "./components/navbar/searchbar";
+import SearchBtn from "./components/UI/searchBtn";
 
 
 function App(){
@@ -16,9 +19,11 @@ function App(){
       <button className="bg-[#25253f] flex flex-row justify-center items-center gap-2 px-4 py-2 rounded-md "><Settings width={15} height={15} />Units <ChevronDown width={15} height={15}/></button>
     </header>
 
-    <main className="max-w-6xl mx-auto space-y-8">
-      <h1 className="text-center text-5xl font-bold">How's the s looking today?</h1>
-    </main>
+    <div className="max-w-6xl mx-auto space-y-8">
+      <h1 className="text-center text-5xl font-bold">How's the sky looking today?</h1>
+    </div>
+
+    <Searchbar/>
    </div>
   );
 };
